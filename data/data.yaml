@@ -1,0 +1,5 @@
+train: C:\Users\Yasho\Downloads\BrainTumorYOLOInceptionV3-VIT-main\BrainTumorYOLOInceptionV3-VIT-main\data\train\images
+val: C:\Users\Yasho\Downloads\BrainTumorYOLOInceptionV3-VIT-main\BrainTumorYOLOInceptionV3-VIT-main\data\val\images
+
+nc: 4
+names: ['No Tumor', 'Pituitary', 'Glioma', 'Meningioma']
